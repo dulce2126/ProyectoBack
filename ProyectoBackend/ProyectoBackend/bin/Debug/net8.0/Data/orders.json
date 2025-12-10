@@ -1,0 +1,44 @@
+[
+  {
+    "Id": "b6ed6eb2-8b6a-412e-a3c4-953536ac7403",
+    "StateType": "PendingState",
+    "PaymentType": null,
+    "ShippingType": null,
+    "Items": [
+      {
+        "ProductName": "PC Oficina B\u00E1sica",
+        "Price": 6500,
+        "Quantity": 1
+      }
+    ],
+    "UserId": "a04f3fd3-9d71-48f5-9d7d-7d164e4a3467"
+  },
+  {
+    "Id": "2a9080e0-debe-417f-b015-c449d76cd019",
+    "StateType": "PendingState",
+    "PaymentType": null,
+    "ShippingType": null,
+    "Items": [
+      {
+        "ProductName": "PC Oficina B\u00E1sica",
+        "Price": 6500,
+        "Quantity": 1
+      }
+    ],
+    "UserId": "a04f3fd3-9d71-48f5-9d7d-7d164e4a3467"
+  },
+  {
+    "Id": "e9b22a76-d4e3-4ac0-9fd6-8e3b04ec68f1",
+    "StateType": "PendingState",
+    "PaymentType": null,
+    "ShippingType": null,
+    "Items": [
+      {
+        "ProductName": "Custom Computer: ASUS Prime H610M, Intel Core i3-12100F, 8GB DDR4 3200MHz, NVIDIA GTX 1650 \u002B Extended Warranty",
+        "Price": 7800,
+        "Quantity": 1
+      }
+    ],
+    "UserId": "a04f3fd3-9d71-48f5-9d7d-7d164e4a3467"
+  }
+]
